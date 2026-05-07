@@ -1,21 +1,21 @@
- Generics niye amar kichu kotha
+# Generics niye amar matha batha
 
-Hi guys! Ajke ami TypeScript er ekta jinish niye ektu kotha bolte aslam, sheta holo Generics. Ami jokhon prothome shuru korlam, eita dekhe amar matha ekbare ghuraichilo. Shob jaigai '<T>' dekhtam ar bhabtam eita abar ki bhoot!
+Hey! Ami Bisal. Ajke ami TypeScript er ekta kothin jinish niye kotha bolbo. Sheta holo Generics. Ami jokhon prothome eita dekhi, amar kache mone hoise eita ki bhoot-preat ! Shob jaigai `<T>` thake, kichui bujhtam na.
 
-Pore bujhlami ashole eita koto kajer. Mone koren, amra ekta function likhbo jeta jekono dhoroner data return korbe. Ekhon 'any' use korle to TypeScript use korar mane-i thake na. Tai amra Generics use kori jate type-ta fixed thake.
+Pore ektu ektu kore bujhlami ashole eita keno lage. Mone koren, ami ekta function banabo jeta jekono dhoroner data nite pare. Ekhon ami jodi `any` likhi, taile to TypeScript use korar kono manei thake na. Tai amra Generics use kori jate type ta thik thake.
 
-Mane amra jokhoni function ta call korbo, tokhon-i bole dibo oita ki type hobe. Niche ekta example dekhen:
+Asol kotha holo, amra jokhoni function call korbo, tokhoni bole dibo oita ki hobe. Niche ekta example dewa holo:
 
-
-<!-- function amarCopyFunction<T>(value: T): T {
-  return value;
+```typescript
+function amarCopyFunction<T>(jinish: T): T {
+  return jinish;
 }
 
-// Ekhon ami icche moto use korte parbo
-const num = amarCopyFunction<number>(10);
-const nam = amarCopyFunction<string>("Rudro"); -->
+// Ekhon ami eita use korbo
+const sonkha = amarCopyFunction<number>(50);
+const nam = amarCopyFunction<string>("Rudro");
+```
+
+Dekhen, alada alada function likhar kono jhamelai nai. Ekta function diyei shob kaj hoye jachche. Eita kintu asholei moja! Prothome ektu kothin lagbe, kintu bar bar korle easy hoye jai.
 
 
-Dekhen, alada alada function likhar kono jhamelai nai. Ekta function diyei shob kaj hoye jachche. Eita kintu asholei moja! Prothome ektu kothin lagleও practice korle kintu easy hoye jai.
-
-To ajke eituk-i...

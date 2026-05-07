@@ -1,28 +1,29 @@
 // Problem 1
-function filterEvenNumbers(numbers: number[]): number[] {
-  const result: number[] = [];
+function filterEvenNumbers(numbers: number[]) {
+  let evens = [];
   for (let i = 0; i < numbers.length; i++) {
-    if (numbers[i] % 2 === 0) {
-      result.push(numbers[i]);
+    let n = numbers[i];
+    if (n % 2 === 0) {
+      evens.push(n);
     }
   }
-  return result;
+  return evens;
 }
 
 // Problem 2
-function reverseString(str: string): string {
-  let reversed = "";
+function reverseString(str: string) {
+  let result = "";
   for (let i = str.length - 1; i >= 0; i--) {
-    reversed += str[i];
+    result = result + str[i];
   }
-  return reversed;
+  return result;
 }
 
 // Problem 3
 type StringOrNumber = string | number;
 
-function checkType(input: StringOrNumber): string {
-  if (typeof input === "string") {
+function checkType(val: StringOrNumber) {
+  if (typeof val === "string") {
     return "String";
   } else {
     return "Number";
@@ -30,7 +31,7 @@ function checkType(input: StringOrNumber): string {
 }
 
 // Problem 4
-function getProperty<T, K extends keyof T>(obj: T, key: K): T[K] {
+function getProperty<X, Y extends keyof X>(obj: X, key: Y) {
   return obj[key];
 }
 
@@ -41,14 +42,14 @@ interface Book {
   publishedYear: number;
 }
 
-function toggleReadStatus(book: Book) {
-  const newBook = {
-    title: book.title,
-    author: book.author,
-    publishedYear: book.publishedYear,
+function toggleReadStatus(b: Book) {
+  let updatedBook = {
+    title: b.title,
+    author: b.author,
+    publishedYear: b.publishedYear,
     isRead: true
   };
-  return newBook;
+  return updatedBook;
 }
 
 // Problem 6
@@ -56,33 +57,33 @@ class Person {
   name: string;
   age: number;
 
-  constructor(name: string, age: number) {
-    this.name = name;
-    this.age = age;
+  constructor(n: string, a: number) {
+    this.name = n;
+    this.age = a;
   }
 }
 
 class Student extends Person {
   grade: string;
 
-  constructor(name: string, age: number, grade: string) {
-    super(name, age);
-    this.grade = grade;
+  constructor(n: string, a: number, g: string) {
+    super(n, a);
+    this.grade = g;
   }
 
-  getDetails(): string {
+  getDetails() {
     return "Name: " + this.name + ", Age: " + this.age + ", Grade: " + this.grade;
   }
 }
 
 // Problem 7
-function getIntersection(arr1: number[], arr2: number[]): number[] {
-  const common: number[] = [];
-  for (let i = 0; i < arr1.length; i++) {
-    const currentNumber = arr1[i];
-    if (arr2.includes(currentNumber)) {
-      common.push(currentNumber);
+function getIntersection(a1: number[], a2: number[]) {
+  let commonOnes = [];
+  for (let i = 0; i < a1.length; i++) {
+    let x = a1[i];
+    if (a2.includes(x)) {
+      commonOnes.push(x);
     }
   }
-  return common;
+  return commonOnes;
 }
